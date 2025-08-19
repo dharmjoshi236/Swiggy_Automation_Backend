@@ -1,0 +1,25 @@
+require('dotenv').config();
+
+module.exports = {
+    PORT: process.env.PORT,
+    AXIOS_URL: process.env.AXIOS_BASE_URL,
+    USER_AGENT_HEADER: process.env.USER_AGENT_HEADER,
+    SWIGGY_CUSTOMER_ID: process.env.SWIGGY_CUSTOMER_ID,
+    __SW: process.env.__SW,
+    DEVICE_ID: process.env.DEVICE_ID,
+    SID: process.env.SID,
+    FONTS_LOADED: process.env.FONTS_LOADED,
+    GCL_AU: process.env.GCL_AU,
+    GID: process.env.GID,
+    IS_LOGGED_IN: process.env.IS_LOGGED_IN,
+    SESSION_TID: process.env.SESSION_TID,
+    DADL: process.env.DADL,
+    OT: process.env.OT,
+    USER_LOCATION: process.env.USER_LOCATION,
+    GA: process.env.GA,
+    GA_YE38MFJRBZ: process.env.GA_YE38MFJRBZ,
+    GA_34JYJ0BCRN: process.env.GA_34JYJ0BCRN,
+    GAT_0: process.env.GAT_0,
+    SWIGGY_REDIRECT_URL: process.env.SWIGGY_REDIRECT_URL,
+    OPEN_AI_API_KEY: process.env.OPEN_AI_API_KEY,
+}
